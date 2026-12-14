@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lydia Sanz Lozano | Energy and climate economist</title>
+<meta name="description" content="Lydia Sanz Lozano is an energy and climate economist working on electricity markets, energy policy and youth participation in climate negotiations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #e3f4f3; --ink: #0d3236; --muted: #3e6468; --line: #b4dcdb;
+    --accent: #45b5aa; --accent-ink: #082a2e;
+    --gold: #45b5aa; --gold-text: #17706c;
+    --head: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+    --body: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0a2a2e; --ink: #e4f6f5; --muted: #9cc8c7; --line: #1e4a4e;
+      --accent: #7ed1d6; --accent-ink: #082a2e;
+      --gold: #7ed1d6; --gold-text: #7ed1d6;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.65 var(--body); }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--gold-text); outline-offset: 3px; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 1.5rem; }
+
+  header.top { padding: 1.5rem 0; }
+  header.top .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+  nav a { text-decoration: none; color: var(--muted); }
+  nav a:hover { color: var(--ink); text-decoration: underline; }
+  .mark { font: 700 1rem var(--head); text-decoration: none; }
+
+  .hero { display: grid; grid-template-columns: 1fr 280px; gap: 3rem; align-items: center; padding: clamp(2rem, 8vw, 5rem) 0 clamp(3rem, 8vw, 4.5rem); }
+  .hero h1 { margin: 0; font: 800 clamp(3rem, 9vw, 5.75rem)/0.95 var(--head); letter-spacing: -0.04em; animation: rise .7s ease-out both; }
+  .portrait { margin: 0; position: relative; }
+  .portrait::before { content: ""; position: absolute; inset: 14px -14px -14px 14px; border: 2px solid var(--gold); border-radius: 10px; }
+  .portrait img { position: relative; display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center top; border-radius: 10px; background: var(--line); }
+  .hero p { max-width: 36rem; margin: 2rem 0 0; font-size: 1.25rem; color: var(--muted); }
+  .hero p + p { margin-top: 1rem; font-size: 1.0625rem; }
+  .btn { display: inline-block; margin: 2rem 1rem 0 0; padding: .85rem 1.4rem; background: var(--accent); color: var(--accent-ink); font-weight: 500; text-decoration: none; border-radius: 6px; }
+  .btn:hover { filter: brightness(1.1); }
+  .btn.alt { background: none; color: var(--ink); border: 1px solid var(--gold); }
+
+  section { padding: 3rem 0; border-top: 1px solid var(--line); }
+  h2 { margin: 0 0 1.5rem; font: 700 1.75rem/1.2 var(--head); letter-spacing: -0.02em; }
+  h3 { margin: 0; font: 700 1.25rem/1.3 var(--head); }
+  .sub { margin: 2rem 0 .5rem; font: 700 1.05rem var(--head); color: var(--gold-text); }
+
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .rows > li { display: grid; grid-template-columns: 10rem 1fr; gap: .25rem 1.5rem; padding: 1.25rem 0; border-top: 1px solid var(--line); }
+  .rows > li:first-child { border-top: 0; padding-top: 0; }
+  .when { color: var(--muted); font-size: .95rem; padding-top: .25rem; }
+  .rows p { margin: .35rem 0 0; max-width: 38rem; }
+  .role { color: var(--muted); }
+
+  .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+  .video iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; background: var(--line); }
+  .video h3 { margin: .75rem 0 .25rem; font-size: 1.05rem; }
+  .video a { color: var(--muted); font-size: .95rem; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0 0 .5rem; }
+  .chips li { padding: .3rem .8rem; border: 1px solid var(--line); border-radius: 999px; font-size: .95rem; }
+
+  .contact a.mail { font: 700 clamp(1.4rem, 5vw, 2.4rem) var(--head); letter-spacing: -0.02em; }
+  .links { display: flex; gap: 1.5rem; margin-top: 1.25rem; flex-wrap: wrap; }
+  footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .95rem; }
+
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .hero h1 { animation: none; } }
+  @media (max-width: 760px) { .hero { grid-template-columns: 1fr; gap: 2rem; } .portrait { order: -1; width: 200px; } }
+  @media (max-width: 640px) { .rows > li { grid-template-columns: 1fr; } .when { padding-top: 0; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top">Lydia Sanz Lozano</a>
+    <nav aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#climate">Climate work</a>
+      <a href="#talks">Talks</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+
+    <div class="hero">
+      <div>
+      <h1>Lydia<br>Sanz Lozano</h1>
+      <p>I’m an energy and climate economist. I model electricity markets and the policies that shape them, and I’ve been a UAE youth delegate at COP27 and COP28.</p>
+      <p>Right now I’m a research assistant on the Barcelona School of Economics energy research team.</p>
+      <a class="btn" href="#research">Read my research</a>
+      <a class="btn alt" href="#contact">Get in touch</a>
+      </div>
+      <figure class="portrait"><img src="lydia.jpg" alt="Portrait of Lydia Sanz Lozano" width="760" height="760"></figure>
+    </div>
+
+    <section id="research">
+      <h2>Research</h2>
+      <ul class="rows">
+        <li>
+          <span class="when">Master’s thesis, 2026</span>
+          <div>
+            <h3>Did Spain’s €818 million battery subsidy shield consumers from gas shocks?</h3>
+            <p>I built a synthetic model of the Spanish grid in PyPSA, added energy storage, and simulated how gas shocks move hourly electricity prices with and without 9.4 GW of batteries.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Honors thesis, 2025</span>
+          <div>
+            <h3>Accelerating the energy transition with renewables</h3>
+            <p>A MATLAB simulation of a new model of a green energy economy, used to run a welfare analysis of renewable energy policies.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Research, 2025</span>
+          <div>
+            <h3>Do “green” acquisitions perform differently?</h3>
+            <p>With Prof. Raul Santaeulalia-Llopis, I classified recent US green M&amp;A by company objective using large language models and web scraping in Python, then compared post-acquisition performance of green and non-green deals.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul class="rows">
+        <li>
+          <span class="when">Dec 2026 – now</span>
+          <div>
+            <h3>Research Assistant</h3>
+            <span class="role"><a href="https://mreguant.github.io/erc-enecml/">Barcelona School of Economics Energy Research Team</a></span>
+            <p>Developing new machine learning methods to evaluate electricity market policies around the world, as part of a €2 million project financed by the European Research Council. I also turn the findings into proofs of concept for businesses in renewable technology.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">May – Jul 2025</span>
+          <div>
+            <h3>Research Assistant to Prof. Raul Santaeulalia-Llopis</h3>
+            <span class="role">NYU Abu Dhabi</span>
+            <p>Built the green M&amp;A classification and the statistical analysis described above.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Mar – Jun 2024</span>
+          <div>
+            <h3>Research Assistant to Prof. Etienne Wasmer</h3>
+            <span class="role">NYU Abu Dhabi</span>
+            <p>Reviewed research on the cyclicality of hiring credits for the <a href="https://www.strategie-plan.gouv.fr/publications/mission-bozio-wasmer-politiques-dexonerations-de-cotisations-sociales-une-inflexion">report on France’s minimum wage reform</a> presented to the Prime Minister, and drafted policy recommendations.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Jun – Aug 2023</span>
+          <div>
+            <h3>Summer Intern</h3>
+            <span class="role"><a href="https://www.doe.gov.ae/">Department of Energy, Abu Dhabi</a></span>
+            <p>Worked on government-wide energy efficiency policy and planned research into energy behaviour. I produced the first public edition of the Department’s Annual Report for its Undersecretary and Chairman.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Jan 2022 – Dec 2023</span>
+          <div>
+            <h3>Vice Chair, Programming</h3>
+            <span class="role"><a href="https://studentenergysummit.org/past-summit/ses-2023/">Student Energy Summit 2023</a></span>
+            <p>Led the team that built the agenda for the largest youth-led energy event, held in November 2023 alongside COP28. I built partnerships with the UN, IRENA, UNFCCC and energy and climate ministries.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="climate">
+      <h2>Climate and energy diplomacy</h2>
+      <ul class="rows">
+        <li>
+          <span class="when">Nov 2022 – Nov 2024</span>
+          <div>
+            <h3>UAE Youth Delegate, COP27, COP28 and COP29</h3>
+            <p>Nominated to the official UAE delegation for COP27 in Egypt and COP28 in Dubai. I attended key negotiations and spoke on youth panels at the UAE Pavilion.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">May – Dec 2024</span>
+          <div>
+            <h3>COP29 Policy Lead</h3>
+            <span class="role"><a href="https://youthenergy.eu/">European Youth Energy Network</a></span>
+            <p>Organized side events and panels for COP29 in Azerbaijan, and built the partnerships with UNFCCC needed to secure observer NGO status for the network.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Jan 2024 – Jan 2026</span>
+          <div>
+            <h3>Organizing Committee Member</h3>
+            <span class="role"><a href="https://www.irena.org/Energy-Transition/Partnerships/Youth-Engagement/IRENA-Youth-Forum">IRENA Youth Forum</a></span>
+            <p>Ran two days of capacity building with bilateral meetings, roundtables and consultations with energy ministries. I moderated the Forum’s official closing at the IRENA Assembly and a panel at Abu Dhabi Sustainability Week.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Jan 2022 – Jan 2023</span>
+          <div>
+            <h3>Student Ambassador</h3>
+            <span class="role"><a href="https://masdar.ae/en/strategic-global-initiatives/y4s">Masdar Future Sustainability Leaders</a></span>
+            <p>Developed climate education projects with other young leaders for Abu Dhabi Sustainability Week, Masdar’s Youth Forum and COP27.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Jan 2021 – Jan 2023</span>
+          <div>
+            <h3>President</h3>
+            <span class="role">Taqa Energy Student Interest Group, NYU Abu Dhabi</span>
+            <p>Organized events that brought energy transition debates to campus and raised awareness of the UAE’s transition potential.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Jan 2020</span>
+          <div>
+            <h3>Youth Rapporteur</h3>
+            <span class="role">IRENA’s inaugural Youth Forum</span>
+            <p>Delivered the outcomes speech to 1,500 ministers and government representatives, and helped draft IRENA’s Youth Statement.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="talks">
+      <h2>Talks and panels</h2>
+      <div class="videos">
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/rC8w5pjpt7Y" title="Student Energy Summit 2023 panel" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          <h3>Student Energy Summit 2023 panel</h3>
+          <a href="https://www.youtube.com/watch?v=rC8w5pjpt7Y">Watch on YouTube</a>
+        </div>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/PP1Wk1ebhuY" title="World Green Economy Summit 2024 panel" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          <h3>World Green Economy Summit 2024 panel</h3>
+          <a href="https://www.youtube.com/watch?v=PP1Wk1ebhuY">Watch on YouTube</a>
+        </div>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/_yQCwFQE7uo" title="IRENA Assembly 2020 youth speech" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          <h3>IRENA Assembly 2020 youth speech</h3>
+          <a href="https://www.youtube.com/watch?v=_yQCwFQE7uo">Watch on YouTube</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="rows">
+        <li>
+          <span class="when">2025 – 2026</span>
+          <div>
+            <h3>Master in Specialized Economics Analysis: Energy, Climate Change &amp; Sustainability</h3>
+            <span class="role"><a href="https://bse.eu/">Barcelona School of Economics</a>, degree awarded by UPF and AUB</span>
+            <p>Courses included Energy Policy Modelling and Regulation, Sustainable Finance and Option Pricing.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2021 – 2025</span>
+          <div>
+            <h3>BA in Economics and Political Science</h3>
+            <span class="role"><a href="https://nyuad.nyu.edu/en/">NYU Abu Dhabi</a>, Magna Cum Laude, University Honors</span>
+            <p>Studied across New York, Paris, Florence, India and Abu Dhabi. Courses included Data Science, Econometrics, Advanced Macroeconomics, Political Economy and Finance.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2019 – 2021</span>
+          <div>
+            <h3>A Levels: 4 A*</h3>
+            <span class="role">Cranleigh Abu Dhabi</span>
+            <p>Maths, Economics, English Literature and French. Highest marks for an Extended Project on the UAE’s renewable energy future.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p class="sub">Modelling and code</p>
+      <ul class="chips"><li>Python</li><li>R</li><li>MATLAB</li><li>STATA</li><li>SQL</li><li>VBA</li><li>PyPSA</li><li>Gurobi</li><li>QGIS</li><li>Machine learning</li><li>GitHub</li></ul>
+      <p class="sub">Data and finance tools</p>
+      <ul class="chips"><li>Bloomberg</li><li>LSEG</li><li>Power BI</li><li>Excel</li></ul>
+      <p class="sub">Methods and topics</p>
+      <ul class="chips"><li>Panel data</li><li>Time series</li><li>Geospatial data</li><li>Battery storage (BESS)</li><li>ESG</li><li>Green and sustainability-linked bonds</li><li>Credit risk</li><li>Corporate finance</li></ul>
+      <p class="sub">Languages</p>
+      <ul class="chips"><li>English (bilingual)</li><li>Spanish (bilingual)</li><li>French (fluent)</li></ul>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Get in touch</h2>
+      <a class="mail" href="mailto:ls5565@nyu.edu">ls5565@nyu.edu</a>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/lydia-sanz-lozano/">LinkedIn</a>
+        <a href="https://github.com/lydiasanzlozano">GitHub</a>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr">2026</span> Lydia Sanz Lozano</div>
+</footer>
+
+<script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+</body>
+</html>
